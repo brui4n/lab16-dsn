@@ -1,0 +1,114 @@
+{
+  "info": {
+    "_postman_id": "750217e7-c460-4398-98c4-472e86739d1f",
+    "name": "Lab16",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "44645259",
+    "_collection_link": "https://go.postman.co/collection/44645259-750217e7-c460-4398-98c4-472e86739d1f?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "1. Registrar estudiante",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": \"E001\",\n  \"nombres\": \"Luis Ángel\",\n  \"apellidos\": \"Campos Valenzuela\",\n  \"correo\": \"luis.campos@tecsup.edu.pe\",\n  \"carrera\": \"Diseño y Desarrollo de Software\",\n  \"ciclo\": \"5\",\n  \"fechaRegistro\": \"2026-06-30\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://ai0ytovgkh.execute-api.us-east-1.amazonaws.com/prod/estudiantes",
+          "protocol": "https",
+          "host": [
+            "ai0ytovgkh",
+            "execute-api",
+            "us-east-1",
+            "amazonaws",
+            "com"
+          ],
+          "path": [
+            "prod",
+            "estudiantes"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "2. Listar estudiantes",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://ai0ytovgkh.execute-api.us-east-1.amazonaws.com/prod/estudiantes",
+          "protocol": "https",
+          "host": [
+            "ai0ytovgkh",
+            "execute-api",
+            "us-east-1",
+            "amazonaws",
+            "com"
+          ],
+          "path": [
+            "prod",
+            "estudiantes"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "3. Consultar estudiante por ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://ai0ytovgkh.execute-api.us-east-1.amazonaws.com/prod/estudiantes/E001",
+          "protocol": "https",
+          "host": [
+            "ai0ytovgkh",
+            "execute-api",
+            "us-east-1",
+            "amazonaws",
+            "com"
+          ],
+          "path": [
+            "prod",
+            "estudiantes",
+            "E001"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "4. Eliminar estudiante por ID",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "https://ai0ytovgkh.execute-api.us-east-1.amazonaws.com/prod/estudiantes/E001",
+          "protocol": "https",
+          "host": [
+            "ai0ytovgkh",
+            "execute-api",
+            "us-east-1",
+            "amazonaws",
+            "com"
+          ],
+          "path": [
+            "prod",
+            "estudiantes",
+            "E001"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
